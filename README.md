@@ -75,7 +75,7 @@ The `Dockerfile` also works on Render, Fly.io, Railway or Google Cloud Run. Set 
 
 ## For reviewers
 
-**Live demo:** _add your Hugging Face Space link here_ · **Stack:** Python, pandas, scikit-learn, FastAPI, vanilla JS, Docker, GitHub Actions
+**Live demo:** xyz· **Stack:** Python, pandas, scikit-learn, FastAPI, vanilla JS, Docker, GitHub Actions
 
 What's worth looking at:
 
